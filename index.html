@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>wire_frame</title>
+  <!-- Tailwind CSS 3.4.19 (npm 빌드 결과물) -->
+  <link rel="stylesheet" href="./dist/vendor/pretendard/pretendardvariable-dynamic-subset.css">
+  <link rel="stylesheet" href="./dist/vendor/swiper-bundle.min.css">
+  <link rel="stylesheet" href="./dist/output.css">
+</head>
+<body>
+
+<header class="w-full bg-white shadow">
+  <nav class="gnb mx-auto flex h-[100px] w-full max-w-[1920px] items-center justify-between px-10">
+    <a href="./index.html" class="text-2xl font-bold text-blue-600">wire_frame</a>
+    <ul class="flex items-center gap-10 text-lg font-medium text-gray-700">
+      <li><a href="#" class="hover:text-blue-600">메뉴1</a></li>
+      <li><a href="#" class="hover:text-blue-600">메뉴2</a></li>
+      <li><a href="#" class="hover:text-blue-600">메뉴3</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<section data-swiper-banner class="swiper relative h-[400px] w-full">
+  <div class="swiper-wrapper">
+          <div class="swiper-slide flex h-[400px] items-center justify-center text-4xl font-bold text-white bg-blue-500">
+        배너 1      </div>
+          <div class="swiper-slide flex h-[400px] items-center justify-center text-4xl font-bold text-white bg-emerald-500">
+        배너 2      </div>
+          <div class="swiper-slide flex h-[400px] items-center justify-center text-4xl font-bold text-white bg-amber-500">
+        배너 3      </div>
+          <div class="swiper-slide flex h-[400px] items-center justify-center text-4xl font-bold text-white bg-rose-500">
+        배너 4      </div>
+      </div>
+  <div class="swiper-pagination"></div>
+  <div class="swiper-button-prev"></div>
+  <div class="swiper-button-next"></div>
+</section>
+
+<div id="fx-root" data-effect="zoom" class="group/root">
+
+<div class="mx-auto flex w-full max-w-[96.25rem] justify-end pt-4">
+  <div role="group" aria-label="이미지 호버 효과" class="inline-flex rounded-full bg-[#F1F3F7] p-1">
+          <button type="button" data-fx="none" aria-pressed="false" class="rounded-full px-4 py-2 text-sm font-medium text-[#4B5263] transition aria-pressed:bg-white aria-pressed:text-[#19286E] aria-pressed:shadow">효과 없음</button>
+          <button type="button" data-fx="zoom" aria-pressed="true" class="rounded-full px-4 py-2 text-sm font-medium text-[#4B5263] transition aria-pressed:bg-white aria-pressed:text-[#19286E] aria-pressed:shadow">줌인</button>
+          <button type="button" data-fx="fade" aria-pressed="false" class="rounded-full px-4 py-2 text-sm font-medium text-[#4B5263] transition aria-pressed:bg-white aria-pressed:text-[#19286E] aria-pressed:shadow">흑백→컬러</button>
+          <button type="button" data-fx="shine" aria-pressed="false" class="rounded-full px-4 py-2 text-sm font-medium text-[#4B5263] transition aria-pressed:bg-white aria-pressed:text-[#19286E] aria-pressed:shadow">빛 지나가기</button>
+      </div>
+</div>
+
+<section id="section01" class="w-full">
+  <div class="mx-auto w-full max-w-[96.25rem]">
+    <div class="flex h-[21rem] pt-[3.4375rem] justify-between">
+      <div>
+        <h2 class="font-['Pretendard_Variable'] text-[1.625rem] font-extrabold leading-[1.2]">
+          지금 뜨는 컨턴체 Pick!
+        </h2>
+        <p class="mt-4 font-['Pretendard_Variable'] text-[1.0625rem] font-normal not-italic leading-[1.2] text-[#4B5263]">Lorem ipsum dolor<br/> sit amet.</p>
+      </div>
+      <ul class="mt-4 flex gap-4">
+                  <li class="h-[17.5rem] w-[12.25rem] shrink-0 overflow-hidden rounded-[0.625rem] border border-solid border-[#11182714]">
+            <div class="group/card relative overflow-hidden h-full w-full">
+  <img src="./img/sample1.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>          </li>
+                  <li class="h-[17.5rem] w-[12.25rem] shrink-0 overflow-hidden rounded-[0.625rem] border border-solid border-[#11182714]">
+            <div class="group/card relative overflow-hidden h-full w-full">
+  <img src="./img/sample2.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>          </li>
+                  <li class="h-[17.5rem] w-[12.25rem] shrink-0 overflow-hidden rounded-[0.625rem] border border-solid border-[#11182714]">
+            <div class="group/card relative overflow-hidden h-full w-full">
+  <img src="./img/sample3.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>          </li>
+                  <li class="h-[17.5rem] w-[12.25rem] shrink-0 overflow-hidden rounded-[0.625rem] border border-solid border-[#11182714]">
+            <div class="group/card relative overflow-hidden h-full w-full">
+  <img src="./img/sample4.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>          </li>
+                  <li class="h-[17.5rem] w-[12.25rem] shrink-0 overflow-hidden rounded-[0.625rem] border border-solid border-[#11182714]">
+            <div class="group/card relative overflow-hidden h-full w-full">
+  <img src="./img/sample5.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>          </li>
+              </ul>
+    </div>
+  </div>
+</section>
+
+<section id="section02" class="w-full">
+  <div class="mx-auto w-full max-w-[96.25rem]">
+    <div class="pt-[4.625rem]">
+      <div class="flex h-8 gap-20">
+        <h2 class="font-['Pretendard_Variable'] text-[1.625rem] font-extrabold leading-[1.2]">
+          지금 뜨는 컨턴체 Pick!2222
+        </h2>
+                <ul data-tags class="flex flex-wrap gap-2">
+                      <li>
+              <button type="button" aria-pressed="false" class="rounded-[1.25rem] bg-[#F1F3F7] px-[0.9375rem] py-[0.5625rem] transition aria-pressed:bg-[#19286E] aria-pressed:text-white aria-pressed:shadow-[0_0.2331rem_0.6219rem_0_#19286E38]">
+                <p class="font-['Pretendard_Variable'] text-base font-medium not-italic leading-[1.2]">태그1</p>
+              </button>
+            </li>
+                      <li>
+              <button type="button" aria-pressed="false" class="rounded-[1.25rem] bg-[#F1F3F7] px-[0.9375rem] py-[0.5625rem] transition aria-pressed:bg-[#19286E] aria-pressed:text-white aria-pressed:shadow-[0_0.2331rem_0.6219rem_0_#19286E38]">
+                <p class="font-['Pretendard_Variable'] text-base font-medium not-italic leading-[1.2]">태그2</p>
+              </button>
+            </li>
+                      <li>
+              <button type="button" aria-pressed="false" class="rounded-[1.25rem] bg-[#F1F3F7] px-[0.9375rem] py-[0.5625rem] transition aria-pressed:bg-[#19286E] aria-pressed:text-white aria-pressed:shadow-[0_0.2331rem_0.6219rem_0_#19286E38]">
+                <p class="font-['Pretendard_Variable'] text-base font-medium not-italic leading-[1.2]">태그3</p>
+              </button>
+            </li>
+                      <li>
+              <button type="button" aria-pressed="false" class="rounded-[1.25rem] bg-[#F1F3F7] px-[0.9375rem] py-[0.5625rem] transition aria-pressed:bg-[#19286E] aria-pressed:text-white aria-pressed:shadow-[0_0.2331rem_0.6219rem_0_#19286E38]">
+                <p class="font-['Pretendard_Variable'] text-base font-medium not-italic leading-[1.2]">태그4</p>
+              </button>
+            </li>
+                      <li>
+              <button type="button" aria-pressed="false" class="rounded-[1.25rem] bg-[#F1F3F7] px-[0.9375rem] py-[0.5625rem] transition aria-pressed:bg-[#19286E] aria-pressed:text-white aria-pressed:shadow-[0_0.2331rem_0.6219rem_0_#19286E38]">
+                <p class="font-['Pretendard_Variable'] text-base font-medium not-italic leading-[1.2]">태그5</p>
+              </button>
+            </li>
+                      <li>
+              <button type="button" aria-pressed="false" class="rounded-[1.25rem] bg-[#F1F3F7] px-[0.9375rem] py-[0.5625rem] transition aria-pressed:bg-[#19286E] aria-pressed:text-white aria-pressed:shadow-[0_0.2331rem_0.6219rem_0_#19286E38]">
+                <p class="font-['Pretendard_Variable'] text-base font-medium not-italic leading-[1.2]">태그6</p>
+              </button>
+            </li>
+                  </ul>
+      </div>
+      <div class="mt-4">
+        <ul class="grid grid-cols-5 gap-5">
+                    <li>
+            <div class="group/card relative overflow-hidden h-44 w-full rounded-[0.625rem]">
+  <img src="./img/sample6.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>            <h3 class="mt-3 font-['Pretendard_Variable'] text-lg font-medium not-italic leading-[1.2]">Lorem</h3>
+          </li>
+                    <li>
+            <div class="group/card relative overflow-hidden h-44 w-full rounded-[0.625rem]">
+  <img src="./img/sample7.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>            <h3 class="mt-3 font-['Pretendard_Variable'] text-lg font-medium not-italic leading-[1.2]">Lorem</h3>
+          </li>
+                    <li>
+            <div class="group/card relative overflow-hidden h-44 w-full rounded-[0.625rem]">
+  <img src="./img/sample8.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>            <h3 class="mt-3 font-['Pretendard_Variable'] text-lg font-medium not-italic leading-[1.2]">Lorem</h3>
+          </li>
+                    <li>
+            <div class="group/card relative overflow-hidden h-44 w-full rounded-[0.625rem]">
+  <img src="./img/sample9.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>            <h3 class="mt-3 font-['Pretendard_Variable'] text-lg font-medium not-italic leading-[1.2]">Lorem</h3>
+          </li>
+                    <li>
+            <div class="group/card relative overflow-hidden h-44 w-full rounded-[0.625rem]">
+  <img src="./img/sample10.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>            <h3 class="mt-3 font-['Pretendard_Variable'] text-lg font-medium not-italic leading-[1.2]">Lorem</h3>
+          </li>
+                  </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="section03" class="w-full">
+  <div class="mx-auto w-full max-w-[96.25rem]">
+    <div class="pt-[4.625rem]">
+      <div class="flex h-8 gap-20">
+        <h2 class="font-['Pretendard_Variable'] text-[1.625rem] font-extrabold leading-[1.2]">
+          지금 뜨는 컨턴체 Pick!333
+        </h2>
+      </div>
+      <div class="mt-4">
+        <ul class="grid grid-cols-5 gap-5">
+                    <li>
+            <div class="group/card relative overflow-hidden h-44 w-full rounded-[0.625rem]">
+  <img src="./img/sample11.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>            <h3 class="mt-3 font-['Pretendard_Variable'] text-lg font-medium not-italic leading-[1.2]">Lorem</h3>
+          </li>
+                    <li>
+            <div class="group/card relative overflow-hidden h-44 w-full rounded-[0.625rem]">
+  <img src="./img/sample12.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>            <h3 class="mt-3 font-['Pretendard_Variable'] text-lg font-medium not-italic leading-[1.2]">Lorem</h3>
+          </li>
+                    <li>
+            <div class="group/card relative overflow-hidden h-44 w-full rounded-[0.625rem]">
+  <img src="./img/sample13.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>            <h3 class="mt-3 font-['Pretendard_Variable'] text-lg font-medium not-italic leading-[1.2]">Lorem</h3>
+          </li>
+                    <li>
+            <div class="group/card relative overflow-hidden h-44 w-full rounded-[0.625rem]">
+  <img src="./img/sample14.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>            <h3 class="mt-3 font-['Pretendard_Variable'] text-lg font-medium not-italic leading-[1.2]">Lorem</h3>
+          </li>
+                    <li>
+            <div class="group/card relative overflow-hidden h-44 w-full rounded-[0.625rem]">
+  <img src="./img/sample15.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>            <h3 class="mt-3 font-['Pretendard_Variable'] text-lg font-medium not-italic leading-[1.2]">Lorem</h3>
+          </li>
+                  </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="section04" class="w-full">
+  <div class="mx-auto w-full max-w-[96.25rem]">
+    <div class="pt-[4.625rem]">
+      <div class="flex h-8 gap-20">
+        <h2 class="font-['Pretendard_Variable'] text-[1.625rem] font-extrabold leading-[1.2]">
+          지금 뜨는 컨턴체 Pick!444
+        </h2>
+      </div>
+      <div class="mt-4">
+        <ul class="grid grid-cols-5 gap-5">
+                    <li>
+            <div class="group/card relative overflow-hidden h-44 w-full rounded-[0.625rem]">
+  <img src="./img/sample16.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>            <h3 class="mt-3 font-['Pretendard_Variable'] text-lg font-medium not-italic leading-[1.2]">Lorem</h3>
+          </li>
+                    <li>
+            <div class="group/card relative overflow-hidden h-44 w-full rounded-[0.625rem]">
+  <img src="./img/sample17.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>            <h3 class="mt-3 font-['Pretendard_Variable'] text-lg font-medium not-italic leading-[1.2]">Lorem</h3>
+          </li>
+                    <li>
+            <div class="group/card relative overflow-hidden h-44 w-full rounded-[0.625rem]">
+  <img src="./img/sample18.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>            <h3 class="mt-3 font-['Pretendard_Variable'] text-lg font-medium not-italic leading-[1.2]">Lorem</h3>
+          </li>
+                    <li>
+            <div class="group/card relative overflow-hidden h-44 w-full rounded-[0.625rem]">
+  <img src="./img/sample19.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>            <h3 class="mt-3 font-['Pretendard_Variable'] text-lg font-medium not-italic leading-[1.2]">Lorem</h3>
+          </li>
+                    <li>
+            <div class="group/card relative overflow-hidden h-44 w-full rounded-[0.625rem]">
+  <img src="./img/sample20.jpg" alt="" class="h-full w-full object-cover transition duration-500 ease-out group-data-[effect=zoom]/root:group-hover/card:scale-110 group-data-[effect=fade]/root:brightness-75 group-data-[effect=fade]/root:grayscale group-data-[effect=fade]/root:group-hover/card:brightness-100 group-data-[effect=fade]/root:group-hover/card:grayscale-0 group-data-[effect=shine]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:scale-110 group-data-[effect=tilt]/root:group-hover/card:rotate-3 group-data-[effect=blur]/root:scale-110 group-data-[effect=blur]/root:blur-sm group-data-[effect=blur]/root:group-hover/card:blur-0 group-data-[effect=sepia]/root:sepia group-data-[effect=sepia]/root:group-hover/card:sepia-0 group-data-[effect=caption]/root:group-hover/card:scale-105">
+  <span class="pointer-events-none absolute inset-y-0 -left-1/2 hidden w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent blur-md group-data-[effect=shine]/root:block group-data-[effect=shine]/root:group-hover/card:transition-transform group-data-[effect=shine]/root:group-hover/card:duration-500 group-data-[effect=shine]/root:group-hover/card:ease-out group-data-[effect=shine]/root:group-hover/card:translate-x-[300%]"></span>
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 hidden translate-y-full bg-gradient-to-t from-black/70 to-transparent px-3 pb-3 pt-8 text-sm font-medium text-white transition-transform duration-300 ease-out group-data-[effect=caption]/root:block group-data-[effect=caption]/root:group-hover/card:translate-y-0">자세히 보기 →</div>
+</div>            <h3 class="mt-3 font-['Pretendard_Variable'] text-lg font-medium not-italic leading-[1.2]">Lorem</h3>
+          </li>
+                  </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="section05" class="w-full">
+  <div class="mx-auto w-full max-w-[96.25rem]">
+    <div class="flex h-[21rem] pt-[138px] justify-between">
+      <div>
+        <h2 class="font-['Pretendard_Variable'] text-[1.625rem] font-extrabold leading-[1.2]">
+          지금 뜨는 컨턴체 Pick!
+        </h2>
+        <p class="mt-4 font-['Pretendard_Variable'] text-[1.0625rem] font-normal not-italic leading-[1.2] text-[#4B5263]">Lorem ipsum dolor<br/> sit amet.</p>
+        <a href="#" class="mt-4 block font-['Pretendard_Variable'] text-[1.0625rem] font-bold leading-[1.2] text-[#19286E]">유튜브 보기 →</a>
+      </div>
+      <ul class="mt-4 flex gap-4">
+                          <li class="h-[17.5rem] w-[12.25rem] shrink-0">
+            <a href="https://www.youtube.com/shorts/K5EDCVsZykE" target="_blank" rel="noopener" data-short="K5EDCVsZykE" class="group/short relative block h-full w-full overflow-hidden rounded-[0.625rem] border">
+              <img src="https://i.ytimg.com/vi/K5EDCVsZykE/oardefault.jpg" alt="" loading="lazy" class="h-full w-full object-cover">
+              <div data-short-player class="pointer-events-none absolute inset-0"></div>
+              <span class="pointer-events-none absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-black/50 text-white transition-opacity duration-300 group-hover/short:opacity-0">▶</span>
+            </a>
+          </li>
+                  <li class="h-[17.5rem] w-[12.25rem] shrink-0">
+            <a href="https://www.youtube.com/shorts/XeStbt_5uaw" target="_blank" rel="noopener" data-short="XeStbt_5uaw" class="group/short relative block h-full w-full overflow-hidden rounded-[0.625rem] border">
+              <img src="https://i.ytimg.com/vi/XeStbt_5uaw/oardefault.jpg" alt="" loading="lazy" class="h-full w-full object-cover">
+              <div data-short-player class="pointer-events-none absolute inset-0"></div>
+              <span class="pointer-events-none absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-black/50 text-white transition-opacity duration-300 group-hover/short:opacity-0">▶</span>
+            </a>
+          </li>
+                  <li class="h-[17.5rem] w-[12.25rem] shrink-0">
+            <a href="https://www.youtube.com/shorts/R2KjaP2cxq8" target="_blank" rel="noopener" data-short="R2KjaP2cxq8" class="group/short relative block h-full w-full overflow-hidden rounded-[0.625rem] border">
+              <img src="https://i.ytimg.com/vi/R2KjaP2cxq8/oardefault.jpg" alt="" loading="lazy" class="h-full w-full object-cover">
+              <div data-short-player class="pointer-events-none absolute inset-0"></div>
+              <span class="pointer-events-none absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-black/50 text-white transition-opacity duration-300 group-hover/short:opacity-0">▶</span>
+            </a>
+          </li>
+                  <li class="h-[17.5rem] w-[12.25rem] shrink-0">
+            <a href="https://www.youtube.com/shorts/jlPRLXPrSNc" target="_blank" rel="noopener" data-short="jlPRLXPrSNc" class="group/short relative block h-full w-full overflow-hidden rounded-[0.625rem] border">
+              <img src="https://i.ytimg.com/vi/jlPRLXPrSNc/oardefault.jpg" alt="" loading="lazy" class="h-full w-full object-cover">
+              <div data-short-player class="pointer-events-none absolute inset-0"></div>
+              <span class="pointer-events-none absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-black/50 text-white transition-opacity duration-300 group-hover/short:opacity-0">▶</span>
+            </a>
+          </li>
+                  <li class="h-[17.5rem] w-[12.25rem] shrink-0">
+            <a href="https://www.youtube.com/shorts/rVTi-G0ou4Y" target="_blank" rel="noopener" data-short="rVTi-G0ou4Y" class="group/short relative block h-full w-full overflow-hidden rounded-[0.625rem] border">
+              <img src="https://i.ytimg.com/vi/rVTi-G0ou4Y/oardefault.jpg" alt="" loading="lazy" class="h-full w-full object-cover">
+              <div data-short-player class="pointer-events-none absolute inset-0"></div>
+              <span class="pointer-events-none absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-black/50 text-white transition-opacity duration-300 group-hover/short:opacity-0">▶</span>
+            </a>
+          </li>
+                  <li class="h-[17.5rem] w-[12.25rem] shrink-0">
+            <a href="https://www.youtube.com/shorts/vZF6ORriVAY" target="_blank" rel="noopener" data-short="vZF6ORriVAY" class="group/short relative block h-full w-full overflow-hidden rounded-[0.625rem] border">
+              <img src="https://i.ytimg.com/vi/vZF6ORriVAY/oardefault.jpg" alt="" loading="lazy" class="h-full w-full object-cover">
+              <div data-short-player class="pointer-events-none absolute inset-0"></div>
+              <span class="pointer-events-none absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-black/50 text-white transition-opacity duration-300 group-hover/short:opacity-0">▶</span>
+            </a>
+          </li>
+              </ul>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<script src="./dist/vendor/swiper-bundle.min.js"></script>
+<script>
+  document.querySelectorAll('[data-swiper-banner]').forEach(function (el) {
+    new Swiper(el, {
+      loop: true,
+      autoplay: { delay: 3000, disableOnInteraction: false },
+      pagination: { el: el.querySelector('.swiper-pagination'), clickable: true },
+      navigation: {
+        nextEl: el.querySelector('.swiper-button-next'),
+        prevEl: el.querySelector('.swiper-button-prev'),
+      },
+    });
+  });
+</script>
+<script>
+  // 이미지 호버 효과 선택 (세그먼트)
+  (function () {
+    var root = document.getElementById('fx-root');
+    if (!root) return;
+    var buttons = root.querySelectorAll('[data-fx]');
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        root.dataset.effect = btn.dataset.fx;
+        buttons.forEach(function (b) {
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+        });
+      });
+    });
+  })();
+</script>
+<script>
+  // 유튜브 쇼츠: 호버하면 음소거 자동재생, 벗어나면 제거
+  document.querySelectorAll('[data-short]').forEach(function (card) {
+    var box = card.querySelector('[data-short-player]');
+    var id = card.dataset.short;
+    card.addEventListener('mouseenter', function () {
+      var iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube.com/embed/' + id +
+        '?autoplay=1&mute=1&controls=0&loop=1&playlist=' + id +
+        '&playsinline=1&modestbranding=1&rel=0';
+      iframe.allow = 'autoplay; encrypted-media';
+      iframe.title = 'YouTube preview';
+      iframe.className = 'h-full w-full scale-125 border-0';
+      box.replaceChildren(iframe);
+    });
+    card.addEventListener('mouseleave', function () {
+      box.replaceChildren();
+    });
+  });
+</script>
+<script>
+  // 태그 선택: 하나만 선택되고, 선택된 태그를 다시 누르면 해제
+  document.querySelectorAll('[data-tags]').forEach(function (list) {
+    var buttons = list.querySelectorAll('button');
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var on = btn.getAttribute('aria-pressed') === 'true';
+        buttons.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+        btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      });
+    });
+  });
+</script>
+</body>
+</html>
