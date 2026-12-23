@@ -1,0 +1,1526 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>예약</title>
+  <link rel="stylesheet" href="./dist/output.css">
+</head>
+<body class="tw-bg-gray-100">
+
+  <!-- wrap: 화면 전체 100% 부모 그리드 -->
+  <!-- ===== 1680 레이아웃 (화면 1680px 이상) ===== -->
+  <div id="wrap-1680" class="tw-hidden wide:tw-grid tw-min-h-screen tw-w-full tw-grid-cols-1 tw-content-start">
+
+    <!-- header: 100% 영역 안에 1680px 가운데 정렬, 좌우 패딩 20px -->
+    <header class="tw-w-full tw-bg-white">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1680px] tw-px-[20px]">
+        <div class="tw-grid tw-h-[80px] tw-grid-cols-12 tw-items-center tw-gap-[20px]">
+          <div class="tw-col-span-3 tw-font-bold">LOGO</div>
+          <nav class="tw-col-span-9 tw-text-right">NAV</nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- banner: 가로 100%, 높이 400px -->
+    <section class="tw-h-[400px] tw-w-full tw-bg-blue-200">
+      <div class="tw-mx-auto tw-flex tw-h-full tw-w-full tw-max-w-[1680px] tw-items-center tw-px-[20px]">
+        BANNER
+      </div>
+    </section>
+    
+    <section class="tw-mt-[55px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1680px] tw-px-[20px]">
+        <div class="tw-flex tw-w-full">
+          <div>
+            <h2 class="tw-font-pretendard tw-text-[20px] tw-font-extrabold">지금 뜨는<br/>콘텐츠 PICK!</h2>
+            <p class="tw-mt-2 tw-font-pretendard tw-text-[12.75px] tw-font-normal tw-text-[#4B5263]">말씀광장에서 지금 가장 많이<br/>찾는 콘텐츠예요.</p>
+          </div>
+          <!-- row-reverse: DOM 마지막 요소가 맨 좌측 → last:tw-ml-0 -->
+          <div class="tw-flex tw-flex-row-reverse tw-w-full">
+            <div class="tw-ml-[20px] tw-h-[297px] tw-w-[208px] tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv19/208/297" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[297px] tw-w-[208px] tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv20/208/297" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[297px] tw-w-[208px] tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv21/208/297" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[297px] tw-w-[208px] tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv22/208/297" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[297px] tw-w-[208px] tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv23/208/297" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[297px] tw-w-[208px] tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv24/208/297" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tw-mt-[78px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1680px] tw-px-[20px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[26px] tw-font-extrabold">지금 끌리는 키워드는?</h2>
+          <ul class="tw-flex tw-ml-[25px]">
+            <li class="tw-mr-[8px] tw-box-border tw-h-[40px] tw-rounded-[20px] tw-bg-[#19286E] tw-px-[16px] tw-py-[10px] tw-text-white tw-shadow-[0px_3.73px_9.95px_0px_#19286E38]"><p>나에 대해 알아보기</p></li>
+            <li class="tw-mr-[8px] tw-box-border tw-h-[40px] tw-rounded-[20px] tw-bg-[#F1F3F7] tw-px-[16px] tw-py-[10px] tw-shadow-[0px_3.73px_9.95px_0px_#19286E38]"><p>용기</p></li>
+          </ul>
+        </div>
+        <div class="tw-mt-[20px] tw-flex tw-w-full">
+          <div class="tw-mr-[20px] tw-w-[312px] last:tw-mr-0">
+            <div class="tw-h-[187px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv25/600/187" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[12px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[20px] tw-w-[312px] last:tw-mr-0">
+            <div class="tw-h-[187px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv26/600/187" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[12px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[20px] tw-w-[312px] last:tw-mr-0">
+            <div class="tw-h-[187px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv27/600/187" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[12px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[20px] tw-w-[312px] last:tw-mr-0">
+            <div class="tw-h-[187px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv28/600/187" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[12px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[20px] tw-w-[312px] last:tw-mr-0">
+            <div class="tw-h-[187px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv29/600/187" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[12px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tw-mt-[72px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1680px] tw-px-[20px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[26px] tw-font-extrabold">취향 발견_예술정원.zip</h2>
+        </div>
+        <div class="tw-mt-[20px] tw-flex tw-w-full">
+          <div class="tw-mr-[20px] tw-w-[312px] last:tw-mr-0">
+            <div class="tw-h-[187px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv30/600/187" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[12px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[20px] tw-w-[312px] last:tw-mr-0">
+            <div class="tw-h-[187px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv31/600/187" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[12px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[20px] tw-w-[312px] last:tw-mr-0">
+            <div class="tw-h-[187px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv32/600/187" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[12px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[20px] tw-w-[312px] last:tw-mr-0">
+            <div class="tw-h-[187px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv33/600/187" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[12px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[20px] tw-w-[312px] last:tw-mr-0">
+            <div class="tw-h-[187px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv34/600/187" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[12px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tw-mt-[72px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1680px] tw-px-[20px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[26px] tw-font-extrabold">NEW 영상 놓칠 수 없죠</h2>
+        </div>
+        <div class="tw-mt-[20px] tw-flex tw-w-full">
+          <div class="tw-mr-[20px] tw-w-[312px] last:tw-mr-0">
+            <div class="tw-h-[187px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv35/600/187" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[12px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[20px] tw-w-[312px] last:tw-mr-0">
+            <div class="tw-h-[187px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv36/600/187" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[12px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[20px] tw-w-[312px] last:tw-mr-0">
+            <div class="tw-h-[187px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv37/600/187" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[12px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[20px] tw-w-[312px] last:tw-mr-0">
+            <div class="tw-h-[187px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv38/600/187" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[12px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[20px] tw-w-[312px] last:tw-mr-0">
+            <div class="tw-h-[187px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv39/600/187" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[12px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tw-mt-[55px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1680px] tw-px-[20px]">
+        <div class="tw-flex tw-w-full">
+          <div class="tw-w-full">
+            <h2 class="tw-font-pretendard tw-text-[26px] tw-font-extrabold">숏츠로 만나는<br/>성경사전</h2>
+            <p class="tw-mt-2 tw-font-pretendard tw-text-[17px] tw-font-normal tw-text-[#4B5263]">짧은 영상으로 성경 속 낱말과<br/>이야기를 쉽게 만나요.</p>
+            <a href="#" class="tw-mt-[24px] tw-block tw-font-pretendard tw-text-[17px] tw-font-bold tw-leading-[1.2] tw-text-[#19286E]">유튜브 보기 →</a>
+          </div>
+          <!-- row-reverse: DOM 마지막 요소가 맨 좌측 → last:tw-ml-0 -->
+          <div class="tw-flex tw-flex-row-reverse tw-w-full tw-mb-[95px]">
+            <div class="tw-ml-[20px] tw-h-[297px] tw-w-[208px] tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv40/208/297" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[297px] tw-w-[208px] tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv41/208/297" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[297px] tw-w-[208px] tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv42/208/297" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[297px] tw-w-[208px] tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv43/208/297" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[297px] tw-w-[208px] tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv44/208/297" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[297px] tw-w-[208px] tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv45/208/297" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="tw-w-full tw-h-[350px] tw-bg-blue-200"></footer>
+
+  </div>
+
+  <!-- ===== 1260 레이아웃 (화면 1260px 이상 ~ 1680px 미만) ===== -->
+  <div id="wrap-1260" class="tw-hidden desk:tw-grid wide:tw-hidden tw-min-h-screen tw-w-full tw-grid-cols-1 tw-content-start">
+
+    <!-- header: 100% 영역 안에 1260px 가운데 정렬, 좌우 패딩 20px -->
+    <header class="tw-w-full tw-bg-white">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1260px] tw-px-[20px]">
+        <div class="tw-grid tw-h-[75px] tw-grid-cols-12 tw-items-center tw-gap-[20px]">
+          <div class="tw-col-span-3 tw-font-bold">LOGO</div>
+          <nav class="tw-col-span-9 tw-text-right">NAV</nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- banner: 가로 100%, 높이 400px -->
+    <section class="tw-h-[400px] tw-w-full tw-bg-blue-200">
+      <div class="tw-mx-auto tw-flex tw-h-full tw-w-full tw-max-w-[1260px] tw-items-center tw-px-[20px]">
+        BANNER
+      </div>
+    </section>
+    
+    <section class="tw-mt-[55px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1260px] tw-px-[20px]">
+        <div class="tw-flex tw-w-full">
+          <div class="tw-w-full">
+            <h2 class="tw-font-pretendard tw-text-[19.5px] tw-font-extrabold">지금 뜨는<br/>콘텐츠 PICK!</h2>
+            <p class="tw-mt-2 tw-font-pretendard tw-text-[12.75px] tw-font-normal tw-text-[#4B5263]">말씀광장에서 지금 가장 많이<br/>찾는 콘텐츠예요.</p>
+          </div>
+          <!-- row-reverse: DOM 마지막 요소가 맨 좌측 → last:tw-ml-0 -->
+          <div class="tw-flex tw-flex-row-reverse tw-w-full">
+            <div class="tw-ml-[20px] tw-h-[222.75px] tw-w-[156px] tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv46/156/223" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[222.75px] tw-w-[156px] tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv47/156/223" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[222.75px] tw-w-[156px] tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv48/156/223" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[222.75px] tw-w-[156px] tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv49/156/223" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[222.75px] tw-w-[156px] tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv50/156/223" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[222.75px] tw-w-[156px] tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv51/156/223" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tw-mt-[78px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1260px] tw-px-[20px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[20px] tw-font-extrabold">지금 끌리는 키워드는?</h2>
+          <ul class="tw-flex tw-ml-[20px]">
+            <li class="tw-mr-[8px] tw-box-border tw-h-[30px] tw-rounded-[15px] tw-bg-[#19286E] tw-px-[12px] tw-py-[6px] tw-text-white tw-shadow-[0px_3.73px_9.95px_0px_#19286E38]"><p style="font-size: 12px;">나에 대해 알아보기</p></li>
+            <li class="tw-mr-[8px] tw-box-border tw-h-[30px] tw-rounded-[15px] tw-bg-[#F1F3F7] tw-px-[12px] tw-py-[6px] tw-shadow-[0px_3.73px_9.95px_0px_#19286E38]"><p style="font-size: 12px;">용기</p></li>
+          </ul>
+        </div>
+        <div class="tw-mt-[20px] tw-flex tw-w-full">
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv52/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[13.5px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv53/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[13.5px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv54/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[13.5px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv55/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[13.5px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv56/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[13.5px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tw-mt-[72px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1260px] tw-px-[20px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[20px] tw-font-extrabold">취향 발견_예술정원.zip</h2>
+        </div>
+        <div class="tw-mt-[20px] tw-flex tw-w-full">
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv57/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[13.5px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv58/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[13.5px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv59/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[13.5px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv60/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[13.5px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv61/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[13.5px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tw-mt-[72px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1260px] tw-px-[20px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[20px] tw-font-extrabold">NEW 영상 놓칠 수 없죠</h2>
+        </div>
+        <div class="tw-mt-[20px] tw-flex tw-w-full">
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv62/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[13.5px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv63/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[13.5px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv64/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[13.5px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv65/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[13.5px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv66/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[13.5px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tw-mt-[55px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1260px] tw-px-[20px]">
+        <div class="tw-flex tw-w-full">
+          <div class="tw-w-full">
+            <h2 class="tw-font-pretendard tw-text-[20px] tw-font-extrabold">숏츠로 만나는<br/>성경사전</h2>
+            <p class="tw-mt-2 tw-font-pretendard tw-text-[12.75px] tw-font-normal tw-text-[#4B5263]">짧은 영상으로 성경 속 낱말과<br/>이야기를 쉽게 만나요.</p>
+            <a href="#" class="tw-mt-[24px] tw-block tw-font-pretendard tw-text-[12.75px] tw-font-bold tw-leading-[1.2] tw-text-[#19286E]">유튜브 보기 →</a>
+          </div>
+          <!-- row-reverse: DOM 마지막 요소가 맨 좌측 → last:tw-ml-0 -->
+          <div class="tw-flex tw-flex-row-reverse tw-w-full tw-mb-[95px]">
+            <div class="tw-ml-[15px] tw-h-[222.75px] tw-w-[156px] tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv67/156/223" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[15px] tw-h-[222.75px] tw-w-[156px] tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv68/156/223" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[15px] tw-h-[222.75px] tw-w-[156px] tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv69/156/223" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[15px] tw-h-[222.75px] tw-w-[156px] tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv70/156/223" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[15px] tw-h-[222.75px] tw-w-[156px] tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv71/156/223" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[15px] tw-h-[222.75px] tw-w-[156px] tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv72/156/223" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="tw-w-full tw-h-[261px] tw-bg-blue-200"></footer>
+  </div>
+
+  <!-- ===== 1200 레이아웃 (화면 1200px 이상 ~ 1260px 미만, 내용 1160px) ===== -->
+  <div id="wrap-1200" class="tw-hidden tab:tw-grid desk:tw-hidden tw-min-h-screen tw-w-full tw-grid-cols-1 tw-content-start">
+    <!-- header: 100% 영역 안에 1200px 가운데 정렬, 좌우 패딩 20px -->
+    <header class="tw-w-full tw-bg-white">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1200px] tw-px-[20px]">
+        <div class="tw-grid tw-h-[75px] tw-grid-cols-12 tw-items-center tw-gap-[20px]">
+          <div class="tw-col-span-3 tw-font-bold">LOGO</div>
+          <nav class="tw-col-span-9 tw-text-right">NAV</nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- banner: 가로 100%, 높이 400px -->
+    <section class="tw-h-[250px] tw-w-full tw-bg-blue-200">
+      <div class="tw-mx-auto tw-flex tw-h-full tw-w-full tw-max-w-[1200px] tw-items-center tw-px-[20px]">
+        BANNER
+      </div>
+    </section>
+    
+    <section class="tw-mt-[55px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1200px] tw-px-[20px]">
+        <div class="tw-flex tw-w-full">
+          <div class="tw-w-full">
+            <h2 class="tw-font-pretendard tw-text-[26px] tw-font-extrabold">지금 뜨는<br/>콘텐츠 PICK!</h2>
+            <p class="tw-mt-2 tw-font-pre tendard tw-text-[17px] tw-font-normal tw-text-[#4B5263]">말씀광장에서 지금 가장 많이<br/>찾는 콘텐츠예요.</p>
+          </div>
+          <!-- row-reverse: DOM 마지막 요소가 맨 좌측 → last:tw-ml-0 -->
+          <div class="tw-flex tw-flex-row-reverse tw-w-full">
+            <div class="tw-ml-[20px] tw-h-[183px] tw-w-[128px] tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv73/128/183" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[183px] tw-w-[128px] tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv74/128/183" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[183px] tw-w-[128px] tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv75/128/183" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[183px] tw-w-[128px] tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv76/128/183" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[183px] tw-w-[128px] tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv77/128/183" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[183px] tw-w-[128px] tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv78/128/183" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tw-mt-[78px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1200px] tw-px-[20px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[26px] tw-font-extrabold">지금 끌리는 키워드는?</h2>
+          <ul class="tw-flex tw-ml-[20px] tw-items-center">
+            <li class="tw-mr-[8px] tw-box-border tw-h-[30px] tw-rounded-[15px] tw-bg-[#19286E] tw-px-[12px] tw-py-[6px] tw-text-white tw-shadow-[0px_3.73px_9.95px_0px_#19286E38]"><p style="font-size: 12px;">나에 대해 알아보기</p></li>
+            <li class="tw-mr-[8px] tw-box-border tw-h-[30px] tw-rounded-[15px] tw-bg-[#F1F3F7] tw-px-[12px] tw-py-[6px] tw-shadow-[0px_3.73px_9.95px_0px_#19286E38]"><p style="font-size: 12px;">용기</p></li>
+          </ul>
+        </div>
+        <div class="tw-mt-[20px] tw-flex tw-w-full">
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv79/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv80/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv81/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv82/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv83/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tw-mt-[72px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1200px] tw-px-[20px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[26px] tw-font-extrabold">취향 발견_예술정원.zip</h2>
+        </div>
+        <div class="tw-mt-[20px] tw-flex tw-w-full">
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv84/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv85/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv86/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv87/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv88/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tw-mt-[72px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1200px] tw-px-[20px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[26px] tw-font-extrabold">NEW 영상 놓칠 수 없죠</h2>
+        </div>
+        <div class="tw-mt-[20px] tw-flex tw-w-full">
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv89/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv90/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv91/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv92/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv93/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[18px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tw-mt-[55px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1200px] tw-px-[20px]">
+        <div class="tw-flex tw-w-full">
+          <div class="tw-w-full">
+            <h2 class="tw-font-pretendard tw-text-[26px] tw-font-extrabold">숏츠로 만나는<br/>성경사전</h2>
+            <p class="tw-mt-2 tw-font-pretendard tw-text-[17px] tw-font-normal tw-text-[#4B5263]">짧은 영상으로 성경 속 낱말과<br/>이야기를 쉽게 만나요.</p>
+            <a href="#" class="tw-mt-[24px] tw-block tw-font-pretendard tw-text-[17px] tw-font-bold tw-leading-[1.2] tw-text-[#19286E]">유튜브 보기 →</a>
+          </div>
+          <!-- row-reverse: DOM 마지막 요소가 맨 좌측 → last:tw-ml-0 -->
+          <div class="tw-flex tw-flex-row-reverse tw-w-full tw-mb-[95px]">
+            <div class="tw-ml-[20px] tw-h-[183px] tw-w-[128px] tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv94/128/183" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[183px] tw-w-[128px] tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv95/128/183" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[183px] tw-w-[128px] tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv96/128/183" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[183px] tw-w-[128px] tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv97/128/183" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[183px] tw-w-[128px] tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv98/128/183" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[183px] tw-w-[128px] tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv99/128/183" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="tw-w-full tw-h-[261px] tw-bg-blue-200"></footer>
+  </div>
+
+  <!-- ===== 1024 레이아웃 (화면 1024px 이상 ~ 1200px 미만, 내용 976px, 좌우 여백 24px) ===== -->
+  <div id="wrap-1024" class="tw-hidden mid:tw-grid tab:tw-hidden tw-min-h-screen tw-w-full tw-grid-cols-1 tw-content-start">
+    <!-- header: 100% 영역 안에 1024px 가운데 정렬, 좌우 패딩 20px -->
+    <header class="tw-w-full tw-bg-white">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1024px] tw-px-[24px]">
+        <div class="tw-grid tw-h-[72px] tw-grid-cols-12 tw-items-center tw-gap-[20px]">
+          <div class="tw-col-span-3 tw-font-bold">LOGO</div>
+          <nav class="tw-col-span-9 tw-text-right">NAV</nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- banner: 가로 100%, 높이 400px -->
+    <section class="tw-h-[213px] tw-w-full tw-bg-blue-200">
+      <div class="tw-mx-auto tw-flex tw-h-full tw-w-full tw-max-w-[1024px] tw-items-center tw-px-[24px]">
+        BANNER
+      </div>
+    </section>
+    
+    <section class="tw-mt-[50px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1024px] tw-px-[24px]">
+        <div class="tw-w-full">
+          <div class="tw-w-full">
+            <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">지금 뜨는 콘텐츠 PICK!</h2>
+            <p class="tw-mt-2 tw-font-pre tendard tw-text-[14px] tw-font-normal tw-text-[#4B5263]">말씀광장에서 지금 가장 많이 찾는 콘텐츠예요.</p>
+          </div>
+          <!-- row-reverse: DOM 마지막 요소가 맨 좌측 → last:tw-ml-0 -->
+          <div class="tw-mt-[18px] tw-flex tw-w-full tw-overflow-x-scroll">
+            <div class="tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv100/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv101/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv102/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv103/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv104/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv105/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tw-mt-[63px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1024px] tw-px-[24px]">
+        <div>
+          <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">지금 끌리는 키워드는?</h2>
+          <ul class="tw-flex tw-items-center" style="margin-top: 20px;">
+            <li class="tw-mr-[8px] tw-box-border tw-h-[30px] tw-rounded-[15px] tw-bg-[#19286E] tw-px-[12px] tw-py-[6px] tw-text-white tw-shadow-[0px_3.73px_9.95px_0px_#19286E38]"><p style="font-size: 12px;">나에 대해 알아보기</p></li>
+            <li class="tw-mr-[8px] tw-box-border tw-h-[30px] tw-rounded-[15px] tw-bg-[#F1F3F7] tw-px-[12px] tw-py-[6px] tw-shadow-[0px_3.73px_9.95px_0px_#19286E38]"><p style="font-size: 12px;">용기</p></li>
+          </ul>
+        </div>
+        <div class="tw-mt-[20px] tw-flex tw-w-full">
+          <div class="tw-mr-[15px] tw-w-[226px] last:tw-mr-0">
+            <div class="tw-h-[136px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv106/600/136" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[226px] last:tw-mr-0">
+            <div class="tw-h-[136px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv107/600/136" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[226px] last:tw-mr-0">
+            <div class="tw-h-[136px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv108/600/136" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[226px] last:tw-mr-0">
+            <div class="tw-h-[136px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv109/600/136" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tw-mt-[56px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1024px] tw-px-[24px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">취향 발견_예술정원.zip</h2>
+        </div>
+        <div class="tw-mt-[20px] tw-flex tw-w-full">
+          <div class="tw-mr-[15px] tw-w-[226px] last:tw-mr-0">
+            <div class="tw-h-[136px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv110/600/136" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[226px] last:tw-mr-0">
+            <div class="tw-h-[136px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv111/600/136" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[226px] last:tw-mr-0">
+            <div class="tw-h-[136px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv112/600/136" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[226px] last:tw-mr-0">
+            <div class="tw-h-[136px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv113/600/136" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tw-mt-[72px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1024px] tw-px-[24px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">NEW 영상 놓칠 수 없죠</h2>
+        </div>
+        <div class="tw-mt-[20px] tw-flex tw-w-full">
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv114/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv115/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv116/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[15px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv117/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tw-mt-[55px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[1024px] tw-px-[24px]">
+        <div class="tw-flex tw-w-full">
+          <div class="tw-w-full tw-flex tw-justify-between">
+            <div class="tw-flex tw-items-center">
+              <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">숏츠로 만나는<br/>성경사전</h2>
+              <p class="tw-ml-[24px] tw-font-pretendard tw-text-[14px] tw-font-normal tw-text-[#4B5263]">짧은 영상으로 성경 속 낱말과<br/>이야기를 쉽게 만나요.</p>
+            </div>
+            <a href="#" class="tw-block tw-font-pretendard tw-text-[14px] tw-font-bold tw-leading-[1.2] tw-text-[#19286E]">유튜브 보기 →</a>
+          </div>
+        </div>
+        <!-- row-reverse: DOM 마지막 요소가 맨 좌측 → last:tw-ml-0 -->
+        <div class="tw-flex tw-w-full tw-overflow-x-scroll tw-mb-[75px] tw-mt-[18px]">
+          <div class="tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv118/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv119/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv120/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv121/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv122/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv123/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+        </div>
+      </div>
+    </section>
+    <footer class="tw-w-full tw-h-[282px] tw-bg-blue-200"></footer>
+  </div>
+
+  <!-- ===== 951 레이아웃 (화면 951px 이상 ~ 1024px 미만, 내용 903px, 좌우 여백 24px, 그리드 간격 24px) ===== -->
+  <div id="wrap-951" class="tw-hidden narrow:tw-grid mid:tw-hidden tw-min-h-screen tw-w-full tw-grid-cols-1 tw-content-start">
+    <!-- header: 100% 영역 안에 951px 가운데 정렬, 좌우 패딩 20px -->
+    <header class="tw-w-full tw-bg-white">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[951px] tw-px-[24px]">
+        <div class="tw-grid tw-h-[72px] tw-grid-cols-12 tw-items-center tw-gap-[24px]">
+          <div class="tw-col-span-3 tw-font-bold">LOGO</div>
+          <nav class="tw-col-span-9 tw-text-right">NAV</nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- banner: 가로 100%, 높이 400px -->
+    <section class="tw-h-[160px] tw-w-full tw-bg-blue-200">
+      <div class="tw-mx-auto tw-flex tw-h-full tw-w-full tw-max-w-[951px] tw-items-center tw-px-[24px]">
+        BANNER
+      </div>
+    </section>
+    
+    <section class="tw-mt-[50px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[951px] tw-px-[24px]">
+        <div class="tw-w-full">
+          <div class="tw-w-full">
+            <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">지금 뜨는 콘텐츠 PICK!</h2>
+            <p class="tw-mt-2 tw-font-pre tendard tw-text-[14px] tw-font-normal tw-text-[#4B5263]">말씀광장에서 지금 가장 많이 찾는 콘텐츠예요.</p>
+          </div>
+          <!-- row-reverse: DOM 마지막 요소가 맨 좌측 → last:tw-ml-0 -->
+          <div class="tw-mt-[18px] tw-flex tw-w-full tw-overflow-x-scroll">
+            <div class="tw-h-[186px] tw-w-[130.5px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv124/130/186" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[186px] tw-w-[130.5px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv125/130/186" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[186px] tw-w-[130.5px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv126/130/186" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[186px] tw-w-[130.5px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv127/130/186" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[186px] tw-w-[130.5px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv128/130/186" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[186px] tw-w-[130.5px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv129/130/186" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tw-mt-[63px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[951px] tw-px-[24px]">
+        <div>
+          <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">지금 끌리는 키워드는?</h2>
+          <ul class="tw-flex tw-items-center" style="margin-top: 14px;">
+            <li class="tw-mr-[8px] tw-box-border tw-h-[30px] tw-rounded-[15px] tw-bg-[#19286E] tw-px-[12px] tw-py-[6px] tw-text-white tw-shadow-[0px_3.73px_9.95px_0px_#19286E38]"><p style="font-size: 12px;">나에 대해 알아보기</p></li>
+            <li class="tw-mr-[8px] tw-box-border tw-h-[30px] tw-rounded-[15px] tw-bg-[#F1F3F7] tw-px-[12px] tw-py-[6px] tw-shadow-[0px_3.73px_9.95px_0px_#19286E38]"><p style="font-size: 12px;">용기</p></li>
+          </ul>
+        </div>
+        <div class="tw-mt-[16px] tw-flex tw-w-full">
+          <div class="tw-mr-[24px] tw-w-[207.75px] last:tw-mr-0">
+            <div class="tw-h-[125px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv130/600/125" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[207.75px] last:tw-mr-0">
+            <div class="tw-h-[125px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv131/600/125" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[207.75px] last:tw-mr-0">
+            <div class="tw-h-[125px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv132/600/125" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[207.75px] last:tw-mr-0">
+            <div class="tw-h-[125px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv133/600/125" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tw-mt-[56px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[951px] tw-px-[24px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">취향 발견_예술정원.zip</h2>
+        </div>
+        <div class="tw-mt-[16px] tw-flex tw-w-full">
+          <div class="tw-mr-[24px] tw-w-[207.75px] last:tw-mr-0">
+            <div class="tw-h-[125px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv134/600/125" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[207.75px] last:tw-mr-0">
+            <div class="tw-h-[125px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv135/600/125" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[207.75px] last:tw-mr-0">
+            <div class="tw-h-[125px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv136/600/125" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[207.75px] last:tw-mr-0">
+            <div class="tw-h-[125px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv137/600/125" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tw-mt-[72px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[951px] tw-px-[24px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">NEW 영상 놓칠 수 없죠</h2>
+        </div>
+        <div class="tw-mt-[16px] tw-flex tw-w-full">
+          <div class="tw-mr-[24px] tw-w-[207.75px] last:tw-mr-0">
+            <div class="tw-h-[125px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv138/600/125" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[207.75px] last:tw-mr-0">
+            <div class="tw-h-[125px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv139/600/125" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[207.75px] last:tw-mr-0">
+            <div class="tw-h-[125px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv140/600/125" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[207.75px] last:tw-mr-0">
+            <div class="tw-h-[125px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv141/600/125" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tw-mt-[57px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[951px] tw-px-[24px]">
+        <div class="tw-flex tw-w-full">
+          <div class="tw-w-full tw-flex tw-justify-between">
+            <div class="tw-flex tw-items-center">
+              <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">숏츠로 만나는<br/>성경사전</h2>
+              <p class="tw-ml-[24px] tw-font-pretendard tw-text-[14px] tw-font-normal tw-text-[#4B5263]">짧은 영상으로 성경 속 낱말과<br/>이야기를 쉽게 만나요.</p>
+            </div>
+            <a href="#" class="tw-block tw-font-pretendard tw-text-[14px] tw-font-bold tw-leading-[1.2] tw-text-[#19286E]">유튜브 보기 →</a>
+          </div>
+        </div>
+        <!-- row-reverse: DOM 마지막 요소가 맨 좌측 → last:tw-ml-0 -->
+        <div class="tw-flex tw-w-full tw-overflow-x-scroll tw-mb-[75px] tw-mt-[18px]">
+          <div class="tw-h-[186px] tw-w-[130.5px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv142/130/186" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[186px] tw-w-[130.5px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv143/130/186" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[186px] tw-w-[130.5px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv144/130/186" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[186px] tw-w-[130.5px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv145/130/186" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[186px] tw-w-[130.5px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv146/130/186" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[186px] tw-w-[130.5px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv147/130/186" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+        </div>
+      </div>
+    </section>
+    <footer class="tw-w-full tw-h-[282px] tw-bg-blue-200"></footer>
+  </div>
+
+  <!-- ===== 816 레이아웃 (화면 816px 이상 ~ 951px 미만, 내용 768px, 좌우 여백 24px, 그리드 간격 24px) ===== -->
+  <div id="wrap-816" class="tw-hidden semi:tw-grid narrow:tw-hidden tw-min-h-screen tw-w-full tw-grid-cols-1 tw-content-start">
+    <!-- header: 100% 영역 안에 816px 가운데 정렬, 좌우 패딩 20px -->
+    <header class="tw-w-full tw-bg-white">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[816px] tw-px-[24px]">
+        <div class="tw-grid tw-h-[72px] tw-grid-cols-12 tw-items-center tw-gap-[24px]">
+          <div class="tw-col-span-3 tw-font-bold">LOGO</div>
+          <nav class="tw-col-span-9 tw-text-right">NAV</nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- banner: 가로 100%, 높이 400px -->
+    <section class="tw-h-[170px] tw-w-full tw-bg-blue-200">
+      <div class="tw-mx-auto tw-flex tw-h-full tw-w-full tw-max-w-[816px] tw-items-center tw-px-[24px]">
+        BANNER
+      </div>
+    </section>
+    
+    <section class="tw-mt-[50px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[816px] tw-px-[24px]">
+        <div class="tw-w-full">
+          <div class="tw-w-full">
+            <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">지금 뜨는 콘텐츠 PICK!</h2>
+            <p class="tw-mt-2 tw-font-pre tendard tw-text-[14px] tw-font-normal tw-text-[#4B5263]">말씀광장에서 지금 가장 많이 찾는 콘텐츠예요.</p>
+          </div>
+          <!-- row-reverse: DOM 마지막 요소가 맨 좌측 → last:tw-ml-0 -->
+          <div class="tw-mt-[18px] tw-flex tw-w-full tw-overflow-x-scroll">
+            <div class="tw-h-[164px] tw-w-[114.67px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv148/115/164" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[16px] tw-h-[164px] tw-w-[114.67px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv149/115/164" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[16px] tw-h-[164px] tw-w-[114.67px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv150/115/164" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[16px] tw-h-[164px] tw-w-[114.67px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv151/115/164" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[16px] tw-h-[164px] tw-w-[114.67px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv152/115/164" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[16px] tw-h-[164px] tw-w-[114.67px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv153/115/164" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tw-mt-[63px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[816px] tw-px-[24px]">
+        <div>
+          <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">지금 끌리는 키워드는?</h2>
+          <ul class="tw-flex tw-items-center" style="margin-top: 14px;">
+            <li class="tw-mr-[8px] tw-box-border tw-h-[34px] tw-rounded-[15px] tw-bg-[#19286E] tw-px-[12px] tw-py-[6px] tw-text-white tw-shadow-[0px_3.73px_9.95px_0px_#19286E38]"><p style="font-size: 12px;">나에 대해 알아보기</p></li>
+            <li class="tw-mr-[8px] tw-box-border tw-h-[34px] tw-rounded-[15px] tw-bg-[#F1F3F7] tw-px-[12px] tw-py-[6px] tw-shadow-[0px_3.73px_9.95px_0px_#19286E38]"><p style="font-size: 12px;">용기</p></li>
+          </ul>
+        </div>
+        <div class="tw-mt-[16px] tw-flex tw-w-full">
+          <div class="tw-mr-[24px] tw-w-[174px] last:tw-mr-0">
+            <div class="tw-h-[104px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv154/600/104" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[174px] last:tw-mr-0">
+            <div class="tw-h-[104px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv155/600/104" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[174px] last:tw-mr-0">
+            <div class="tw-h-[104px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv156/600/104" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[174px] last:tw-mr-0">
+            <div class="tw-h-[104px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv157/600/104" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tw-mt-[56px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[816px] tw-px-[24px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">취향 발견_예술정원.zip</h2>
+        </div>
+        <div class="tw-mt-[16px] tw-flex tw-w-full">
+          <div class="tw-mr-[24px] tw-w-[174px] last:tw-mr-0">
+            <div class="tw-h-[104px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv158/600/104" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[174px] last:tw-mr-0">
+            <div class="tw-h-[104px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv159/600/104" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[174px] last:tw-mr-0">
+            <div class="tw-h-[104px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv160/600/104" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[174px] last:tw-mr-0">
+            <div class="tw-h-[104px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv161/600/104" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tw-mt-[72px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[816px] tw-px-[24px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">NEW 영상 놓칠 수 없죠</h2>
+        </div>
+        <div class="tw-mt-[16px] tw-flex tw-w-full">
+          <div class="tw-mr-[24px] tw-w-[174px] last:tw-mr-0">
+            <div class="tw-h-[104px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv162/600/104" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[174px] last:tw-mr-0">
+            <div class="tw-h-[104px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv163/600/104" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[174px] last:tw-mr-0">
+            <div class="tw-h-[104px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv164/600/104" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[174px] last:tw-mr-0">
+            <div class="tw-h-[104px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv165/600/104" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tw-mt-[57px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[816px] tw-px-[24px]">
+        <div class="tw-flex tw-w-full">
+          <div class="tw-w-full tw-flex tw-justify-between">
+            <div class="tw-flex tw-items-center">
+              <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">숏츠로 만나는<br/>성경사전</h2>
+              <p class="tw-ml-[24px] tw-font-pretendard tw-text-[14px] tw-font-normal tw-text-[#4B5263]">짧은 영상으로 성경 속 낱말과<br/>이야기를 쉽게 만나요.</p>
+            </div>
+            <a href="#" class="tw-block tw-font-pretendard tw-text-[14px] tw-font-bold tw-leading-[1.2] tw-text-[#19286E]">유튜브 보기 →</a>
+          </div>
+        </div>
+        <!-- row-reverse: DOM 마지막 요소가 맨 좌측 → last:tw-ml-0 -->
+        <div class="tw-flex tw-w-full tw-overflow-x-scroll tw-mb-[75px] tw-mt-[18px]">
+          <div class="tw-h-[164px] tw-w-[114.67px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv166/115/164" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[16px] tw-h-[164px] tw-w-[114.67px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv167/115/164" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[16px] tw-h-[164px] tw-w-[114.67px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv168/115/164" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[16px] tw-h-[164px] tw-w-[114.67px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv169/115/164" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[16px] tw-h-[164px] tw-w-[114.67px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv170/115/164" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[16px] tw-h-[164px] tw-w-[114.67px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv171/115/164" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+        </div>
+      </div>
+    </section>
+    <footer class="tw-w-full tw-h-[282px] tw-bg-blue-200"></footer>
+  </div>
+
+  <!-- ===== 752 레이아웃 (화면 768px 이상 ~ 816px 미만, 내용 704px, 좌우 여백 24px, 그리드 간격 24px) ===== -->
+  <div id="wrap-752" class="tw-hidden small:tw-grid semi:tw-hidden tw-min-h-screen tw-w-full tw-grid-cols-1 tw-content-start">
+    <!-- header: 100% 영역 안에 752px 가운데 정렬, 좌우 패딩 20px -->
+    <header class="tw-w-full tw-bg-white">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[752px] tw-px-[24px]">
+        <div class="tw-grid tw-h-[72px] tw-grid-cols-12 tw-items-center tw-gap-[24px]">
+          <div class="tw-col-span-3 tw-font-bold">LOGO</div>
+          <nav class="tw-col-span-9 tw-text-right">NAV</nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- banner: 가로 100%, 높이 400px -->
+    <section class="tw-h-[170px] tw-w-full tw-bg-blue-200">
+      <div class="tw-mx-auto tw-flex tw-h-full tw-w-full tw-max-w-[752px] tw-items-center tw-px-[24px]">
+        BANNER
+      </div>
+    </section>
+    
+    <section class="tw-mt-[50px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[752px] tw-px-[24px]">
+        <div class="tw-w-full">
+          <div class="tw-w-full">
+            <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">지금 뜨는 콘텐츠 PICK!</h2>
+            <p class="tw-mt-2 tw-font-pre tendard tw-text-[14px] tw-font-normal tw-text-[#4B5263]">말씀광장에서 지금 가장 많이 찾는 콘텐츠예요.</p>
+          </div>
+          <!-- row-reverse: DOM 마지막 요소가 맨 좌측 → last:tw-ml-0 -->
+          <div class="tw-flex tw-w-full tw-overflow-x-scroll tw-mb-[75px] tw-mt-[18px]">
+            <div class="tw-h-[226px] tw-w-[158px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv172/158/226" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[24px] tw-h-[226px] tw-w-[158px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv173/158/226" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[24px] tw-h-[226px] tw-w-[158px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv174/158/226" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[24px] tw-h-[226px] tw-w-[158px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv175/158/226" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[24px] tw-h-[226px] tw-w-[158px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv176/158/226" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[24px] tw-h-[226px] tw-w-[158px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv177/158/226" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tw-mt-[63px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[752px] tw-px-[24px]">
+        <div>
+          <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">지금 끌리는 키워드는?</h2>
+          <ul class="tw-flex tw-items-center" style="margin-top: 14px;">
+            <li class="tw-mr-[8px] tw-box-border tw-h-[34px] tw-rounded-[15px] tw-bg-[#19286E] tw-px-[12px] tw-py-[6px] tw-text-white tw-shadow-[0px_3.73px_9.95px_0px_#19286E38]"><p style="font-size: 12px;">나에 대해 알아보기</p></li>
+            <li class="tw-mr-[8px] tw-box-border tw-h-[34px] tw-rounded-[15px] tw-bg-[#F1F3F7] tw-px-[12px] tw-py-[6px] tw-shadow-[0px_3.73px_9.95px_0px_#19286E38]"><p style="font-size: 12px;">용기</p></li>
+          </ul>
+        </div>
+        <div class="tw-mt-[16px] tw-flex tw-w-full">
+          <div class="tw-mr-[24px] tw-w-[158px] last:tw-mr-0">
+            <div class="tw-h-[95px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv178/600/95" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[158px] last:tw-mr-0">
+            <div class="tw-h-[95px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv179/600/95" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[158px] last:tw-mr-0">
+            <div class="tw-h-[95px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv180/600/95" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[158px] last:tw-mr-0">
+            <div class="tw-h-[95px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv181/600/95" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tw-mt-[56px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[752px] tw-px-[24px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">취향 발견_예술정원.zip</h2>
+        </div>
+        <div class="tw-mt-[16px] tw-flex tw-w-full">
+          <div class="tw-mr-[24px] tw-w-[158px] last:tw-mr-0">
+            <div class="tw-h-[95px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv182/600/95" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[158px] last:tw-mr-0">
+            <div class="tw-h-[95px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv183/600/95" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[158px] last:tw-mr-0">
+            <div class="tw-h-[95px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv184/600/95" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[158px] last:tw-mr-0">
+            <div class="tw-h-[95px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv185/600/95" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tw-mt-[72px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[752px] tw-px-[24px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">NEW 영상 놓칠 수 없죠</h2>
+        </div>
+        <div class="tw-mt-[16px] tw-flex tw-w-full">
+          <div class="tw-mr-[24px] tw-w-[158px] last:tw-mr-0">
+            <div class="tw-h-[95px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv186/600/95" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[158px] last:tw-mr-0">
+            <div class="tw-h-[95px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv187/600/95" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[158px] last:tw-mr-0">
+            <div class="tw-h-[95px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv188/600/95" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[158px] last:tw-mr-0">
+            <div class="tw-h-[95px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv189/600/95" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tw-mt-[57px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[752px] tw-px-[24px]">
+        <div class="tw-flex tw-w-full">
+          <div class="tw-w-full tw-flex tw-justify-between">
+            <div class="tw-flex tw-items-center">
+              <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">숏츠로 만나는<br/>성경사전</h2>
+              <p class="tw-ml-[24px] tw-font-pretendard tw-text-[14px] tw-font-normal tw-text-[#4B5263]">짧은 영상으로 성경 속 낱말과<br/>이야기를 쉽게 만나요.</p>
+            </div>
+            <a href="#" class="tw-block tw-font-pretendard tw-text-[14px] tw-font-bold tw-leading-[1.2] tw-text-[#19286E]">유튜브 보기 →</a>
+          </div>
+        </div>
+        <!-- row-reverse: DOM 마지막 요소가 맨 좌측 → last:tw-ml-0 -->
+        <div class="tw-flex tw-w-full tw-overflow-x-scroll tw-mb-[75px] tw-mt-[18px]">
+          <div class="tw-h-[226px] tw-w-[158px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv190/158/226" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[226px] tw-w-[158px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv191/158/226" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[226px] tw-w-[158px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv192/158/226" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[226px] tw-w-[158px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv193/158/226" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[226px] tw-w-[158px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv194/158/226" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[226px] tw-w-[158px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv195/158/226" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+        </div>
+      </div>
+    </section>
+    <footer class="tw-w-full tw-h-[282px] tw-bg-blue-200"></footer>
+  </div>
+
+
+  <!-- ===== 720 레이아웃 (화면 720px 이상 ~ 768px 미만, 내용 672px, 좌우 여백 24px, 그리드 간격 24px) ===== -->
+  <div id="wrap-720" class="tw-hidden phone:tw-grid small:tw-hidden tw-min-h-screen tw-w-full tw-grid-cols-1 tw-content-start">
+    <!-- header: 100% 영역 안에 720px 가운데 정렬, 좌우 패딩 20px -->
+    <header class="tw-w-full tw-bg-white">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[720px] tw-px-[24px]">
+        <div class="tw-grid tw-h-[72px] tw-grid-cols-12 tw-items-center tw-gap-[24px]">
+          <div class="tw-col-span-3 tw-font-bold">LOGO</div>
+          <nav class="tw-col-span-9 tw-text-right">NAV</nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- banner: 가로 100%, 높이 400px -->
+    <section class="tw-h-[160px] tw-w-full tw-bg-blue-200">
+      <div class="tw-mx-auto tw-flex tw-h-full tw-w-full tw-max-w-[720px] tw-items-center tw-px-[24px]">
+        BANNER
+      </div>
+    </section>
+    
+    <section class="tw-mt-[50px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[720px] tw-px-[24px]">
+        <div class="tw-w-full">
+          <div class="tw-w-full">
+            <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">지금 뜨는 콘텐츠 PICK!</h2>
+            <p class="tw-mt-2 tw-font-pre tendard tw-text-[14px] tw-font-normal tw-text-[#4B5263]">말씀광장에서 지금 가장 많이 찾는 콘텐츠예요.</p>
+          </div>
+          <!-- row-reverse: DOM 마지막 요소가 맨 좌측 → last:tw-ml-0 -->
+          <div class="tw-mt-[18px] tw-flex tw-w-full tw-overflow-x-scroll">
+            <div class="tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv196/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv197/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv198/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv199/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv200/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[20px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv201/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tw-mt-[63px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[720px] tw-px-[24px]">
+        <div>
+          <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">지금 끌리는 키워드는?</h2>
+          <ul class="tw-flex tw-items-center" style="margin-top: 14px;">
+            <li class="tw-mr-[8px] tw-box-border tw-h-[30px] tw-rounded-[15px] tw-bg-[#19286E] tw-px-[12px] tw-py-[6px] tw-text-white tw-shadow-[0px_3.73px_9.95px_0px_#19286E38]"><p style="font-size: 12px;">나에 대해 알아보기</p></li>
+            <li class="tw-mr-[8px] tw-box-border tw-h-[30px] tw-rounded-[15px] tw-bg-[#F1F3F7] tw-px-[12px] tw-py-[6px] tw-shadow-[0px_3.73px_9.95px_0px_#19286E38]"><p style="font-size: 12px;">용기</p></li>
+          </ul>
+        </div>
+        <div class="tw-mt-[16px] tw-flex tw-w-full">
+          <div class="tw-mr-[24px] tw-w-[226px] last:tw-mr-0">
+            <div class="tw-h-[136px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv202/600/136" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[226px] last:tw-mr-0">
+            <div class="tw-h-[136px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv203/600/136" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[226px] last:tw-mr-0">
+            <div class="tw-h-[136px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv204/600/136" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tw-mt-[56px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[720px] tw-px-[24px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">취향 발견_예술정원.zip</h2>
+        </div>
+        <div class="tw-mt-[16px] tw-flex tw-w-full">
+          <div class="tw-mr-[24px] tw-w-[226px] last:tw-mr-0">
+            <div class="tw-h-[136px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv205/600/136" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[226px] last:tw-mr-0">
+            <div class="tw-h-[136px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv206/600/136" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[226px] last:tw-mr-0">
+            <div class="tw-h-[136px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv207/600/136" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tw-mt-[72px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[720px] tw-px-[24px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">NEW 영상 놓칠 수 없죠</h2>
+        </div>
+        <div class="tw-mt-[16px] tw-flex tw-w-full">
+          <div class="tw-mr-[24px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv208/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv209/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[234px] last:tw-mr-0">
+            <div class="tw-h-[140px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv210/600/140" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tw-mt-[57px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[720px] tw-px-[24px]">
+        <div class="tw-flex tw-w-full">
+          <div class="tw-w-full tw-flex tw-justify-between">
+            <div class="tw-flex tw-items-center">
+              <h2 class="tw-font-pretendard tw-text-[22px] tw-font-extrabold">숏츠로 만나는<br/>성경사전</h2>
+              <p class="tw-ml-[24px] tw-font-pretendard tw-text-[14px] tw-font-normal tw-text-[#4B5263]">짧은 영상으로 성경 속 낱말과<br/>이야기를 쉽게 만나요.</p>
+            </div>
+            <a href="#" class="tw-block tw-font-pretendard tw-text-[14px] tw-font-bold tw-leading-[1.2] tw-text-[#19286E]">유튜브 보기 →</a>
+          </div>
+        </div>
+        <!-- row-reverse: DOM 마지막 요소가 맨 좌측 → last:tw-ml-0 -->
+        <div class="tw-flex tw-w-full tw-overflow-x-scroll tw-mb-[75px] tw-mt-[18px]">
+          <div class="tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] last:tw-ml-0 tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv211/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv212/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv213/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv214/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv215/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[24px] tw-h-[231px] tw-w-[162px] tw-shrink-0 tw-rounded-[8px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv216/162/231" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+        </div>
+      </div>
+    </section>
+    <footer class="tw-w-full tw-h-[282px] tw-bg-blue-200"></footer>
+  </div>
+
+  <!-- ===== 416 레이아웃 (화면 720px 미만, 내용 376px, 좌우 여백 20px, 그리드 간격 15px) ===== -->
+  <div id="wrap-416" class="tw-grid phone:tw-hidden tw-min-h-screen tw-w-full tw-grid-cols-1 tw-content-start">
+    <!-- header: 100% 영역 안에 416px 가운데 정렬, 좌우 패딩 20px -->
+    <header class="tw-w-full tw-bg-white">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[416px] tw-px-[20px]">
+        <div class="tw-grid tw-h-[72px] tw-grid-cols-12 tw-items-center tw-gap-[15px]">
+          <div class="tw-col-span-3 tw-font-bold">LOGO</div>
+          <nav class="tw-col-span-9 tw-text-right">NAV</nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- banner: 가로 100%, 높이 400px -->
+    <section class="tw-h-[170px] tw-w-full tw-bg-blue-200">
+      <div class="tw-mx-auto tw-flex tw-h-full tw-w-full tw-max-w-[416px] tw-items-center tw-px-[20px]">
+        BANNER
+      </div>
+    </section>
+    
+    <section class="tw-mt-[50px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[416px] tw-px-[20px]">
+        <div class="tw-w-full">
+          <div class="tw-w-full">
+            <h2 class="tw-font-pretendard tw-text-[20px] tw-font-extrabold">지금 뜨는 콘텐츠 PICK!</h2>
+            <p class="tw-mt-2 tw-font-pre tendard tw-text-[14px] tw-font-normal tw-text-[#4B5263]">말씀광장에서 지금 가장 많이 찾는 콘텐츠예요.</p>
+          </div>
+          <!-- row-reverse: DOM 마지막 요소가 맨 좌측 → last:tw-ml-0 -->
+          <div class="tw-mt-[18px] tw-flex tw-w-full tw-overflow-x-scroll">
+            <div class="tw-h-[200px] tw-w-[140px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv217/140/200" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[15px] tw-h-[200px] tw-w-[140px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv218/140/200" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[15px] tw-h-[200px] tw-w-[140px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv219/140/200" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[15px] tw-h-[200px] tw-w-[140px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv220/140/200" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[15px] tw-h-[200px] tw-w-[140px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv221/140/200" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <div class="tw-ml-[15px] tw-h-[200px] tw-w-[140px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv222/140/200" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tw-mt-[63px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[416px] tw-px-[20px]">
+        <div>
+          <h2 class="tw-font-pretendard tw-text-[20px] tw-font-extrabold">지금 끌리는 키워드는?</h2>
+          <ul class="tw-flex tw-items-center" style="margin-top: 14px;">
+            <li class="tw-mr-[8px] tw-box-border tw-h-[30px] tw-rounded-[15px] tw-bg-[#19286E] tw-px-[12px] tw-py-[6px] tw-text-white tw-shadow-[0px_3.73px_9.95px_0px_#19286E38]"><p style="font-size: 12px;">나에 대해 알아보기</p></li>
+            <li class="tw-mr-[8px] tw-box-border tw-h-[30px] tw-rounded-[15px] tw-bg-[#F1F3F7] tw-px-[12px] tw-py-[6px] tw-shadow-[0px_3.73px_9.95px_0px_#19286E38]"><p style="font-size: 12px;">용기</p></li>
+          </ul>
+        </div>
+        <div class="tw-mt-[16px] tw-flex tw-w-full tw-overflow-x-scroll">
+          <div class="tw-mr-[24px] tw-w-[180.5px] tw-shrink-0 last:tw-mr-0">
+            <div class="tw-h-[108px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv223/600/108" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[180.5px] tw-shrink-0 last:tw-mr-0">
+            <div class="tw-h-[108px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv224/600/108" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[180.5px] tw-shrink-0 last:tw-mr-0">
+            <div class="tw-h-[108px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv225/600/108" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tw-mt-[56px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[416px] tw-px-[20px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[20px] tw-font-extrabold">취향 발견_예술정원.zip</h2>
+        </div>
+        <div class="tw-mt-[16px] tw-flex tw-w-full tw-overflow-x-scroll">
+          <div class="tw-mr-[24px] tw-w-[180.5px] tw-shrink-0 last:tw-mr-0">
+            <div class="tw-h-[108px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv226/600/108" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[180.5px] tw-shrink-0 last:tw-mr-0">
+            <div class="tw-h-[108px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv227/600/108" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[180.5px] tw-shrink-0 last:tw-mr-0">
+            <div class="tw-h-[108px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv228/600/108" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tw-mt-[72px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[416px] tw-px-[20px]">
+        <div class="tw-flex">
+          <h2 class="tw-font-pretendard tw-text-[20px] tw-font-extrabold">NEW 영상 놓칠 수 없죠</h2>
+        </div>
+        <div class="tw-mt-[16px] tw-flex tw-w-full tw-overflow-x-scroll">
+          <div class="tw-mr-[24px] tw-w-[180.5px] tw-shrink-0 last:tw-mr-0">
+            <div class="tw-h-[108px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv229/600/108" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[180.5px] tw-shrink-0 last:tw-mr-0">
+            <div class="tw-h-[108px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv230/600/108" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+          <div class="tw-mr-[24px] tw-w-[180.5px] tw-shrink-0 last:tw-mr-0">
+            <div class="tw-h-[108px] tw-w-full tw-rounded-[10px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden" style="box-sizing: border-box;"><img src="https://picsum.photos/seed/rsv231/600/108" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+            <p class="tw-mt-[10px] tw-font-pretendard tw-text-[15px] tw-font-medium">마태스트</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tw-mt-[57px] tw-w-full">
+      <div class="tw-mx-auto tw-w-full tw-max-w-[416px] tw-px-[20px]">
+        <div class="tw-flex tw-w-full">
+          <div class="tw-w-full tw-flex tw-items-start">
+            <div class="tw-items-center">
+              <h2 class="tw-font-pretendard tw-text-[20px] tw-font-extrabold">숏츠로 만나는<br/>성경사전</h2>
+              <a href="#" style="margin-top: 10px;" class="tw-block tw-font-pretendard tw-text-[14px] tw-font-bold tw-leading-[1.2] tw-text-[#19286E]">유튜브 보기 →</a>
+            </div>
+            <p class="tw-ml-[24px] tw-font-pretendard tw-text-[14px] tw-font-normal tw-text-[#4B5263]">짧은 영상으로 성경 속 낱말과<br/>이야기를 쉽게 만나요.</p>
+          </div>
+        </div>
+        <!-- row-reverse: DOM 마지막 요소가 맨 좌측 → last:tw-ml-0 -->
+        <div class="tw-flex tw-w-full tw-overflow-x-scroll tw-mb-[75px] tw-mt-[18px]">
+          <div class="tw-h-[200px] tw-w-[140px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv232/140/200" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[15px] tw-h-[200px] tw-w-[140px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv233/140/200" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[15px] tw-h-[200px] tw-w-[140px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv234/140/200" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[15px] tw-h-[200px] tw-w-[140px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv235/140/200" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[15px] tw-h-[200px] tw-w-[140px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv236/140/200" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+          <div class="tw-ml-[15px] tw-h-[200px] tw-w-[140px] tw-shrink-0 tw-rounded-[7.5px] tw-border tw-border-solid tw-border-[#11182714] tw-overflow-hidden"><img src="https://picsum.photos/seed/rsv237/140/200" alt="" loading="lazy" class="tw-h-full tw-w-full tw-object-cover"></div>
+        </div>
+      </div>
+    </section>
+    <footer class="tw-w-full tw-h-[282px] tw-bg-blue-200"></footer>
+  </div>
+
+
+
+  
+
+
+  
+
+  <!-- 그리드 오버레이 (버튼으로 토글) -->
+  <div id="grid-overlay" class="tw-pointer-events-none tw-fixed tw-inset-0 tw-z-40 tw-transition-[clip-path] tw-duration-700 tw-ease-out" style="clip-path: inset(0 0 100% 0);">
+    <!-- 1680 grid -->
+    <div class="tw-hidden wide:tw-block tw-relative tw-mx-auto tw-h-full tw-w-full tw-max-w-[1680px] tw-px-[20px]">
+      <!-- 좌우 여백 20px (녹색) -->
+      <div class="tw-absolute tw-inset-y-0 tw-left-0 tw-w-[20px] tw-bg-green-500/30"></div>
+      <div class="tw-absolute tw-inset-y-0 tw-right-0 tw-w-[20px] tw-bg-green-500/30"></div>
+      <div class="tw-grid tw-h-full tw-grid-cols-12 tw-gap-[20px]">
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+      </div>
+    </div>
+    <!-- 1260 grid -->
+    <div class="tw-hidden desk:tw-block wide:tw-hidden tw-relative tw-mx-auto tw-h-full tw-w-full tw-max-w-[1260px] tw-px-[20px]">
+      <!-- 좌우 여백 20px (녹색) -->
+      <div class="tw-absolute tw-inset-y-0 tw-left-0 tw-w-[20px] tw-bg-green-500/30"></div>
+      <div class="tw-absolute tw-inset-y-0 tw-right-0 tw-w-[20px] tw-bg-green-500/30"></div>
+      <div class="tw-grid tw-h-full tw-grid-cols-12 tw-gap-[20px]">
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+      </div>
+    </div>
+    <!-- 1200 grid -->
+    <div class="tw-hidden tab:tw-block desk:tw-hidden tw-relative tw-mx-auto tw-h-full tw-w-full tw-max-w-[1200px] tw-px-[20px]">
+      <!-- 좌우 여백 20px (녹색) -->
+      <div class="tw-absolute tw-inset-y-0 tw-left-0 tw-w-[20px] tw-bg-green-500/30"></div>
+      <div class="tw-absolute tw-inset-y-0 tw-right-0 tw-w-[20px] tw-bg-green-500/30"></div>
+      <div class="tw-grid tw-h-full tw-grid-cols-12 tw-gap-[20px]">
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+      </div>
+    </div>
+    <!-- 1024 grid -->
+    <div class="tw-hidden mid:tw-block tab:tw-hidden tw-relative tw-mx-auto tw-h-full tw-w-full tw-max-w-[1024px] tw-px-[24px]">
+      <!-- 좌우 여백 24px (녹색) -->
+      <div class="tw-absolute tw-inset-y-0 tw-left-0 tw-w-[24px] tw-bg-green-500/30"></div>
+      <div class="tw-absolute tw-inset-y-0 tw-right-0 tw-w-[24px] tw-bg-green-500/30"></div>
+      <div class="tw-grid tw-h-full tw-grid-cols-12 tw-gap-[20px]">
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+      </div>
+    </div>
+    <!-- 720 grid -->
+    <div class="tw-hidden phone:tw-block small:tw-hidden tw-relative tw-mx-auto tw-h-full tw-w-full tw-max-w-[720px] tw-px-[24px]">
+      <!-- 좌우 여백 24px (녹색) -->
+      <div class="tw-absolute tw-inset-y-0 tw-left-0 tw-w-[24px] tw-bg-green-500/30"></div>
+      <div class="tw-absolute tw-inset-y-0 tw-right-0 tw-w-[24px] tw-bg-green-500/30"></div>
+      <div class="tw-grid tw-h-full tw-grid-cols-12 tw-gap-[24px]">
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+      </div>
+    </div>
+    <!-- 416 grid -->
+    <div class="tw-block phone:tw-hidden tw-relative tw-mx-auto tw-h-full tw-w-full tw-max-w-[416px] tw-px-[20px]">
+      <!-- 좌우 여백 20px (녹색) -->
+      <div class="tw-absolute tw-inset-y-0 tw-left-0 tw-w-[20px] tw-bg-green-500/30"></div>
+      <div class="tw-absolute tw-inset-y-0 tw-right-0 tw-w-[20px] tw-bg-green-500/30"></div>
+      <div class="tw-grid tw-h-full tw-grid-cols-12 tw-gap-[15px]">
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+      </div>
+    </div>
+    <!-- 816 grid -->
+    <div class="tw-hidden semi:tw-block narrow:tw-hidden tw-relative tw-mx-auto tw-h-full tw-w-full tw-max-w-[816px] tw-px-[24px]">
+      <!-- 좌우 여백 24px (녹색) -->
+      <div class="tw-absolute tw-inset-y-0 tw-left-0 tw-w-[24px] tw-bg-green-500/30"></div>
+      <div class="tw-absolute tw-inset-y-0 tw-right-0 tw-w-[24px] tw-bg-green-500/30"></div>
+      <div class="tw-grid tw-h-full tw-grid-cols-12 tw-gap-[24px]">
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+      </div>
+    </div>
+    <!-- 752 grid -->
+    <div class="tw-hidden small:tw-block semi:tw-hidden tw-relative tw-mx-auto tw-h-full tw-w-full tw-max-w-[752px] tw-px-[24px]">
+      <!-- 좌우 여백 24px (녹색) -->
+      <div class="tw-absolute tw-inset-y-0 tw-left-0 tw-w-[24px] tw-bg-green-500/30"></div>
+      <div class="tw-absolute tw-inset-y-0 tw-right-0 tw-w-[24px] tw-bg-green-500/30"></div>
+      <div class="tw-grid tw-h-full tw-grid-cols-12 tw-gap-[24px]">
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+      </div>
+    </div>
+    <!-- 951 grid -->
+    <div class="tw-hidden narrow:tw-block mid:tw-hidden tw-relative tw-mx-auto tw-h-full tw-w-full tw-max-w-[951px] tw-px-[24px]">
+      <!-- 좌우 여백 24px (녹색) -->
+      <div class="tw-absolute tw-inset-y-0 tw-left-0 tw-w-[24px] tw-bg-green-500/30"></div>
+      <div class="tw-absolute tw-inset-y-0 tw-right-0 tw-w-[24px] tw-bg-green-500/30"></div>
+      <div class="tw-grid tw-h-full tw-grid-cols-12 tw-gap-[24px]">
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+        <div class="tw-bg-red-500/20"></div>
+      </div>
+    </div>
+  </div>
+
+  <button id="grid-toggle" type="button"
+    class="tw-fixed tw-bottom-[20px] tw-right-[20px] tw-z-50 tw-rounded tw-bg-gray-900 tw-px-4 tw-py-2 tw-text-sm tw-font-semibold tw-text-white hover:tw-bg-gray-700">
+    Grid OFF
+  </button>
+
+  <script>
+    const overlay = document.getElementById('grid-overlay');
+    const btn = document.getElementById('grid-toggle');
+    let on = false;
+    btn.addEventListener('click', () => {
+      on = !on;
+      // 위에서 아래로 스르르 펼쳐지고, 끌 때는 위로 접힘
+      overlay.style.clipPath = on ? 'inset(0 0 0 0)' : 'inset(0 0 100% 0)';
+      btn.textContent = on ? 'Grid ON' : 'Grid OFF';
+    });
+  </script>
+</body>
+</html>
